@@ -1,0 +1,50 @@
+# ==============================
+# Environment & secrets
+# ==============================
+.env
+.env.local
+.env.*.local
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# ==============================
+# OS / Editor
+# ==============================
+.DS_Store
+.vscode/
+.idea/
+
+# ==============================
+# Logs / runtime artifacts
+# ==============================
+*.log
+pipeline.log
+
+# ==============================
+# Generated media artifacts
+# Keep folder structure via .gitkeep files
+# ==============================
+assets/images/job_*/
+assets/videos/job_*/
+assets/audio/job_*/
+assets/output/*.mp4
+assets/output/*.mov
+assets/output/*.avi
+assets/output/*.mkv
+!assets/images/.gitkeep
+!assets/videos/.gitkeep
+!assets/audio/.gitkeep
+!assets/output/.gitkeep

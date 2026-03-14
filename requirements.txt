@@ -1,0 +1,47 @@
+# ══════════════════════════════════════════════════════════════
+#  AI Marketing Video Generator — Python dependencies
+# ══════════════════════════════════════════════════════════════
+#
+#  Minimum Python version: 3.10
+#
+#  Install:
+#    pip install -r requirements.txt
+#
+#  For GPU-accelerated Stable Diffusion (optional), also run:
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#    pip install diffusers transformers accelerate safetensors
+# ══════════════════════════════════════════════════════════════
+
+# ── Core API framework ─────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.4
+python-multipart==0.0.20
+
+# ── Environment & utilities ────────────────────────────────────
+python-dotenv==1.0.1
+aiofiles==24.1.0
+
+# ── OpenAI  (GPT-4o script + TTS + DALL-E 3 storyboard) ───────
+openai==1.59.5
+
+# ── HTTP client  (DALL-E image download, ElevenLabs) ──────────
+httpx==0.28.1
+requests==2.32.3
+
+# ── Image processing  (placeholder storyboards) ───────────────
+Pillow==11.1.0
+
+# ── Streamlit frontend ─────────────────────────────────────────
+streamlit==1.41.1
+
+# ── Optional: Stable Diffusion (GPU required) ─────────────────
+# Uncomment the lines below and set USE_STABLE_DIFFUSION=true in .env
+#
+# torch==2.5.1
+# torchvision==0.20.1
+# diffusers==0.32.0
+# transformers==4.47.1
+# accelerate==1.2.1
+# safetensors==0.4.5
+# xformers==0.0.28.post3   # optional: faster attention on NVIDIA GPUs
